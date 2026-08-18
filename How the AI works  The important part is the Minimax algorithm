@@ -1,0 +1,17 @@
+                    Current Board
+                         |
+                 Is game finished?
+                    /          \
+                  Yes           No
+                  |              |
+             Evaluate       Generate moves
+                                 |
+                         ┌───────┴───────┐
+                         ↓               ↓
+                    AI's move       Human's move
+                    MAXIMIZE         MINIMIZE
+                         \               /
+                          \             /
+                           Best score
+                               |
+                         Best AI move
