@@ -1,0 +1,11 @@
+| Requirement            | Implementation |
+| ---------------------- | -------------- |
+| Human vs AI            | ✅              |
+| Tic-Tac-Toe game       | ✅              |
+| AI agent               | ✅              |
+| Minimax                | ✅              |
+| Alpha-Beta Pruning     | ✅              |
+| Game-state evaluation  | ✅              |
+| Winning/draw detection | ✅              |
+| Unbeatable AI          | ✅              |
+| No external libraries  | ✅              |
